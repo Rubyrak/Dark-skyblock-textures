@@ -1,24 +1,19 @@
 {
   "pack": {
-    "pack_format": 55,
-    "min_format": 55,
-    "max_format": 150,
-    "supported_formats": {
-      "min_inclusive": 55,
-      "max_inclusive": 150
-    },
+    "min_format": 88,
+    "max_format": 300,
     "description": {
       "text": "",
       "extra": [
-        { "text": "v2.0 ", "color": "red", "bold": true },
+        { "text": "v2.1 ", "color": "red", "bold": true },
         { "text": "Catharsis needed\n", "color": "dark_purple" }
       ]
     }
   },
   "catharsis:pack/v1": {
     "id": "skyblock_dark_mode",
-    "version": "2.0",
-    "dependencies": { "catharsis": ">=1.0.0-beta.14" }
+    "version": "2.1",
+    "dependencies": { "catharsis": ">=1.0.0-beta.21" }
   },
   "fabric:overlays": {
     "entries": [

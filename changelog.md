@@ -1,3 +1,15 @@
+# v2.1 - (2026-12-08)
+## New content
+- Added a dark variant of the Acacia island in the park, for all you Sven lovers.
+
+## Fixes
+- Some dark blocks were missing from the End isle "secret room".
+- Bumped catharsis minimum version.
+- Bumped resource pack version for future proofing.
+
+## Contact
+
+
 # v2.0 - (2026-06-13)
 ## IMPORTANT
 This is the first complete [Catharsis](https://modrinth.com/mod/catharsis) release. If you encounter any issue, please report it.
@@ -14,7 +26,7 @@ This is the first complete [Catharsis](https://modrinth.com/mod/catharsis) relea
 # v1.2 - (2026-04-05)
 ## New content (with-out Respackopts)
 - Added dark variant blocks in the Draconic Altar room of the end
-- Added compatibility with Stay True resorce pack in some areas
+- Added compatibility with Stay True resource pack in some areas
 
 ### Custom textures (with Respackopts)
 - Added soulfire as a possible fire texture
