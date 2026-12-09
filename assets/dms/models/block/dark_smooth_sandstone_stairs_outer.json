@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "dms:block/dark_sandstone_top",
+    "side": "dms:block/dark_sandstone_top",
+    "top": "dms:block/dark_sandstone_top"
+  }
+}

@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/template_fire_floor",
-  "textures": {
-    "fire": "firmskyblock:block/dark_fire_0"
-  }
-}

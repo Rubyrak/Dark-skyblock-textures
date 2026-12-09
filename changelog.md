@@ -1,10 +1,14 @@
-# v2.1 - (2026-12-08)
+# v2.1 - (2026-12-09)
+## IMPORTANT
+Starting with this release, Firmament mod will no longer be supported.
+[Catharsis](https://modrinth.com/mod/catharsis) is now the only supported mod.
+
 ## New content
-- Added a dark variant of the Acacia island in the park, for all you Sven lovers.
+- Added a dark variant of the Savanna island in The Park, for all you Sven lovers!
 
 ## Fixes
-- Some dark blocks were missing from the End isle "secret room".
-- Bumped catharsis minimum version.
+- Some dark blocks were missing from The End "secret room".
+- Bumped catharsis minimum required version.
 - Bumped resource pack version for future proofing.
 
 ## Contact

@@ -1,4 +1,0 @@
-{
-    condition: "!islands.enableWinter",
-    fallback: "assets/dms/overrides/blocks/dms_winter.json"
-}

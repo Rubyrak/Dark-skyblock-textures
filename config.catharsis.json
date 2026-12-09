@@ -87,10 +87,10 @@
                 "type": "boolean",
                 "id": "dms_park_wolfs",
                 "title": {
-                    "text": "Acacia island in the park"
+                    "text": "Park - Savanna cave"
                 },
                "description": {
-                    "text": "To grind Sven slayer",
+                    "text": "To grind Sven slayer.",
                     "color": "gray"
                 },
                 "default": false
