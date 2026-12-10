@@ -1,4 +1,4 @@
-# v2.1 - (2026-12-09)
+# v2.1 - (2026-12-10)
 ## IMPORTANT
 Starting with this release, Firmament mod will no longer be supported.
 [Catharsis](https://modrinth.com/mod/catharsis) is now the only supported mod.
