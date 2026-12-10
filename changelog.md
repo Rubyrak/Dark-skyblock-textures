@@ -7,7 +7,8 @@ Starting with this release, Firmament mod will no longer be supported.
 - Added a dark variant of the Savanna island in The Park, for all you Sven lovers!
 
 ## Fixes
-- Some dark blocks were missing from The End "secret room".
+- Remade most of non-vanilla textures so they match their actual vanilla-style instead of the 1.8.9 one.
+- Added some dark blocks variants missing from The End "secret room".
 - Bumped catharsis minimum required version.
 - Bumped resource pack version for future proofing.
 
